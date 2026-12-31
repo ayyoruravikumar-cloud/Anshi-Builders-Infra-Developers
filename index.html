@@ -1040,7 +1040,7 @@ section:not(.grand-hero){scroll-margin-top:24px}
 </footer>
 
 <script>
-  var soldFlatNumbers = [];
+  var soldFlatNumbers = ["301", "401"];
   document.querySelectorAll("[data-flat-number]").forEach(function (card) {
     var flatNumber = card.getAttribute("data-flat-number");
     if (soldFlatNumbers.indexOf(flatNumber) === -1) return;
